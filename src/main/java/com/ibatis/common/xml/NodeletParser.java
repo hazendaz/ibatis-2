@@ -333,20 +333,6 @@ public class NodeletParser {
     }
 
     /**
-     * Instantiates a new path.
-     *
-     * @param path
-     *          the path
-     */
-    public Path(String path) {
-      for (String node : path.split("/+")) {
-        if (!node.isEmpty()) {
-          nodeList.add(node);
-        }
-      }
-    }
-
-    /**
      * Adds the.
      *
      * @param node
